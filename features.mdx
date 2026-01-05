@@ -1,0 +1,136 @@
+---
+title: Core Features and Use Cases
+description: Explore the main capabilities of the documentation space, including organization tools and management options for projects.
+---
+
+## Overview
+
+Yocheved Zelishovsky provides a powerful documentation space to organize and manage your project docs efficiently. You create structured content, collaborate with teams, search quickly, and track changes with version control. These core features help you maintain clear, up-to-date documentation for any project.
+
+<Columns cols={3}>
+  <Card title="Organize Docs" icon="folder" href="#document-organization">
+    Build folder structures and nest pages intuitively.
+  </Card>
+  <Card title="Collaborate" icon="users" href="#collaboration">
+    Share securely and work together in real time.
+  </Card>
+  <Card title="Search & Track" icon="search" href="#search-version">
+    Find content fast and manage versions effortlessly.
+  </Card>
+</Columns>
+
+## Document Organization and Folder Structures
+
+Organize your documentation using intuitive folder structures. You create nested folders to group related pages, making navigation simple for large projects.
+
+<Steps>
+  <Step title="Create a Folder" icon="plus">
+    Navigate to your workspace root. Click the `New Folder` button and name it, such as `api-reference`.
+
+    ```
+    /workspace
+    └── api-reference/
+    ```
+  </Step>
+  <Step title="Nest Pages" icon="folder-plus">
+    Inside the folder, add MDX pages. Use the sidebar to drag and reorder for logical hierarchy.
+  </Step>
+  <Step title="Preview Structure" icon="eye">
+    The sidebar reflects your tree. Changes sync instantly across devices.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Limit nesting to three levels deep to keep navigation user-friendly.
+</Callout>
+
+```mermaid
+graph TD
+    A[Workspace] --> B[Project Docs]
+    B --> C[API Reference]
+    C --> D[Endpoints]
+    B --> E[User Guide]
+    E --> F[Quickstart]
+```
+
+## Collaboration and Sharing Features
+
+Invite team members and control access precisely. You share public links, set permissions, or enable real-time editing.
+
+<Tabs>
+  <Tab title="Public Sharing" icon="globe">
+    Generate shareable links for read-only access.
+
+    ```
+    https://docs.yochevedzelishovsky.com/project-name/folder/page
+    ```
+
+    Customize with password protection or expiration dates.
+  </Tab>
+  <Tab title="Team Permissions" icon="shield">
+    Add collaborators via email. Assign roles like Editor or Viewer.
+
+    <CodeGroup tabs="JSON,YAML">
+    ```json
+    {
+      "user@example.com": "editor",
+      "team@company.com": "viewer"
+    }
+    ```
+    ```yaml
+    collaborators:
+      user@example.com: editor
+      team@company.com: viewer
+    ```
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+## Search and Version Control Basics
+
+Search across all docs instantly. Version control tracks every change, letting you revert or compare histories.
+
+### Quick Search
+
+Type keywords in the top search bar. Results highlight matches in titles, content, and code blocks.
+
+### Version Control Workflow
+
+<Expandable title="View Change History" default-open="true">
+  Right-click a page and select `View Versions`. Compare diffs side-by-side.
+
+  | Version | Date       | Author     | Changes                  |
+  |---------|------------|------------|--------------------------|
+  | v1.2.0 | 2024-10-15 | You       | Added collaboration API |
+  | v1.1.0 | 2024-10-10 | Alice     | Fixed folder structure  |
+  | v1.0.0 | 2024-10-01 | You       | Initial project setup   |
+</Expandable>
+
+<Callout kind="info">
+  Enable auto-save to capture versions every 30 seconds.
+</Callout>
+
+## Use Cases for Project Documentation
+
+Apply these features to real scenarios.
+
+<Columns cols={2}>
+  <Card title="API Projects" icon="code" horizontal>
+    Organize endpoints in folders, collaborate on specs, and track spec versions.
+  </Card>
+  <Card title="Team Onboarding" icon="users" horizontal>
+    Share guides publicly, control edit access, and search for policies quickly.
+  </Card>
+</Columns>
+
+<Expandable title="Advanced Use Case: Multi-Project Workspace">
+  Maintain separate folders per project. Use search filters by folder or tag for cross-project queries.
+
+  ```
+  /yocheved-zelishovsky
+  ├── project-alpha/
+  └── project-beta/
+      ├── docs/
+      └── api/
+  ```
+</Expandable>

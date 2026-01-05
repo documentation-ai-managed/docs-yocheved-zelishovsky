@@ -1,0 +1,105 @@
+---
+title: Welcome to Yocheved Zelishovsky Documentation
+description: Discover the overview of Yocheved Zelishovsky's documentation space, a platform designed for organizing and managing project documentation efficiently.
+---
+
+## Overview
+
+Welcome to Yocheved Zelishovsky's documentation space. You use this platform to organize, manage, and collaborate on all your project documentation. It provides a centralized hub where you create, version, and share docs effortlessly. Whether you document code projects, workflows, or team guides, this space keeps everything structured and accessible.
+
+You benefit from intuitive tools that scale with your needs. Start by creating pages, embedding code, and linking resources. The platform supports Markdown, MDX components, and custom styling with your brand color `#3B82F6`.
+
+<Callout kind="info">
+This documentation space integrates seamlessly with your workflow. Access it via `https://docs.example.com` for full features.
+</Callout>
+
+## Key Features
+
+Discover the core capabilities that make documentation management simple and powerful.
+
+<Columns cols={3}>
+  <Card title="Organized Structure" icon="folder" href="#structure">
+    Build hierarchical pages with frontmatter, headings, and components. Nest content logically for easy navigation.
+  </Card>
+  <Card title="Version Control" icon="git-branch" href="#versions">
+    Track changes with built-in versioning. Roll back edits and collaborate without conflicts.
+  </Card>
+  <Card title="Advanced Search" icon="search" href="#search">
+    Find content instantly across pages. Use full-text search with filters for tags and dates.
+  </Card>
+</Columns>
+
+## Quick Start
+
+Get up and running in minutes. Follow these steps to create your first documentation page.
+
+<Steps>
+  <Step title="Create a New Page" icon="plus">
+    Navigate to the dashboard and select "New Page". Choose the MDX template for rich components.
+  </Step>
+  <Step title="Add Content" icon="edit-3">
+    Write in Markdown. Add components like `<Callout>` or `<Steps>` for interactive docs.
+
+````markdown
+## Your First Section
+
+Use `backticks` for `{variables}` and `<components>`.
+````
+  </Step>
+  <Step title="Publish and Share" icon="share-2">
+    Preview changes, then publish. Share the link or embed in your apps.
+  </Step>
+</Steps>
+
+## Brand Guidelines
+
+Maintain consistency with Yocheved Zelishovsky branding. Use the primary color `#3B82F6` for accents.
+
+<Tabs>
+  <Tab title="CSS Usage" icon="code">
+    Apply the brand color in styles.
+
+````css
+:root {
+  --brand-primary: #3B82F6;
+}
+
+.button {
+  background-color: var(--brand-primary);
+  color: white;
+}
+````
+  </Tab>
+  <Tab title="Component Styling" icon="palette">
+    Customize components with the color.
+
+````jsx
+<Card title="Branded Card" style={{borderColor: '#3B82F6'}}>
+  Your content here.
+</Card>
+````
+  </Tab>
+</Tabs>
+
+## Navigation and Next Steps
+
+Explore more with these quick links.
+
+<Columns cols={2}>
+  <Card title="Quickstart Guide" icon="zap" href="/quickstart">
+    Dive into detailed setup and examples.
+  </Card>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your documentation space.
+  </Card>
+  <Card title="Changelog" icon="git-commit" href="/changelog">
+    Stay updated with latest releases.
+  </Card>
+  <Card title="Configuration" icon="settings" href="/configuration">
+    Customize your docs environment.
+  </Card>
+</Columns>
+
+<Callout kind="tip">
+Ready to build? Start with the [Quickstart Guide](/quickstart) for hands-on examples. Customize with `#3B82F6` for your brand.
+</Callout>

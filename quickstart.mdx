@@ -1,0 +1,130 @@
+---
+title: Getting Started with Yocheved Zelishovsky
+description: Learn how to set up your account and create your first documentation project in just a few minutes.
+---
+
+## Prerequisites
+
+Before you begin, ensure you have the following:
+
+<Callout kind="info">
+
+- A modern web browser like Chrome, Firefox, or Safari
+- An email address for account verification
+- Optional: Node.js (v18+) if using the CLI for uploads
+
+</Callout>
+
+## Create Your Account
+
+Sign up for Yocheved Zelishovsky in under a minute. Follow these steps to register and log in.
+
+<Steps>
+  <Step title="Visit the Dashboard" icon="monitor">
+    Open your browser and navigate to `https://dashboard.example.com`.
+  </Step>
+  <Step title="Sign Up" icon="user-plus">
+    Click **Sign Up** and enter your email, name, and a strong password. Verify your email via the confirmation link sent to your inbox.
+  </Step>
+  <Step title="Log In" icon="log-in">
+    Return to the dashboard and log in with your credentials. You'll land on the main interface.
+  </Step>
+</Steps>
+
+## Create a New Documentation Space
+
+Organize your project docs by creating a dedicated space.
+
+<Steps>
+  <Step title="New Space" icon="plus">
+    From the dashboard, click **New Space** in the top-right corner.
+  </Step>
+  <Step title="Configure Space" icon="settings">
+    Enter a name like `My Project Docs`, select a template (e.g., "Default"), and choose visibility: public or private.
+  </Step>
+  <Step title="Save and Enter" icon="check-circle">
+    Click **Create**. Your new space opens automatically.
+  </Step>
+</Steps>
+
+## Upload Your Initial Project Files
+
+Add your existing Markdown files, images, or entire repos to the space. Choose your preferred method.
+
+<Tabs>
+  <Tab title="Web UI (Drag & Drop)" icon="upload">
+    In your space, drag files directly into the **Files** panel or click **Upload Files**.
+
+    <Image
+      src="https://example.com/docs/upload-drag-drop.png"
+      alt="Drag and drop files into the upload area"
+      width="800"
+      height="500"
+    />
+  </Tab>
+  <Tab title="CLI Upload" icon="terminal">
+    Install the CLI and upload via command line.
+
+    <CodeGroup tabs="npm,yarn" show-lines="true">
+````bash
+npm install -g @yocheved/cli
+````
+````bash
+yarn global add @yocheved/cli
+````
+    </CodeGroup>
+
+    Authenticate and upload:
+
+````bash
+yocheved login --email your@email.com
+yocheved space upload my-project-docs ./src/docs
+````
+  </Tab>
+  <Tab title="Git Integration" icon="git-branch">
+    Connect your GitHub repo for automatic sync.
+
+    1. Go to **Settings > Integrations**
+    2. Authorize GitHub
+    3. Select repo: `yourusername/my-project`
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Start with 5-10 key files like `README.md`, `api.mdx`, and screenshots to see instant previews.
+</Callout>
+
+## Basic Interface Tour
+
+Familiarize yourself with the core panels.
+
+<Columns cols={3}>
+  <Card title="Editor" icon="edit-3" href="#editor">
+    Write and preview MDX in real-time with syntax highlighting.
+  </Card>
+  <Card title="Files" icon="folder" href="#files">
+    Manage your docs tree, search, and organize.
+  </Card>
+  <Card title="Preview" icon="eye" href="#preview">
+    Live site preview with navigation and search.
+  </Card>
+</Columns>
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Authentication" icon="shield" href="/authentication">
+    Secure your spaces with API keys and webhooks.
+  </Card>
+  <Card title="Advanced Customization" icon="settings" href="/configuration">
+    Themes, custom domains, and integrations.
+  </Card>
+</Columns>
+
+<Expandable title="Troubleshooting Common Issues" default-open="false">
+  - **Upload fails?** Check file size limits (`<10MB` per file) and format (MDX, MD, images).
+  - **Login issues?** Clear browser cache or use incognito mode.
+  - Need help? Visit the [community forum](https://dashboard.example.com/support).
+</Expandable>
+
+You're now ready to build your documentation! Your first space is live at `https://docs.example.com/your-space`.

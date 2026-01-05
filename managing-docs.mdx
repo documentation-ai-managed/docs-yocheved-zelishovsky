@@ -1,0 +1,129 @@
+---
+title: Managing Your Project Documentation
+description: Step-by-step guidance on creating, editing, and maintaining documentation within your space.
+---
+
+## Overview
+
+Manage your Yocheved Zelishovsky documentation space efficiently. Create new pages, edit existing content, import from external sources, organize with tags, and export or archive as needed. Follow these structured workflows to keep your project docs organized and up-to-date.
+
+<Columns cols={3}>
+  <Card title="Create New Docs" icon="file-plus" href="#creating-docs">
+    Start fresh with templates.
+  </Card>
+  <Card title="Import Content" icon="upload" href="#importing-content">
+    Bring in Markdown or HTML.
+  </Card>
+  <Card title="Organize with Tags" icon="tag" href="#tagging">
+    Categorize for easy search.
+  </Card>
+</Columns>
+
+## Creating and Editing Documents
+
+Begin by creating new documents directly in your space.
+
+<Steps>
+  <Step title="Create a New Page" icon="plus">
+    Navigate to your space dashboard. Click the `New Document` button. Choose a template like `Guide` or `API Reference`.
+
+    Select a file name, such as `managing-docs.mdx`.
+  </Step>
+  <Step title="Edit Content" icon="edit-3">
+    Open the document in the editor. Use Markdown and MDX components for rich formatting.
+
+````mdx
+## Example Section
+
+Add your content here.
+
+<Callout kind="tip">Use components like Steps for guides.</Callout>
+````
+
+  </Step>
+  <Step title="Save and Publish" icon="save">
+    Preview changes, then click `Publish`. Your doc now appears in the navigation.
+  </Step>
+</Steps>
+
+<Callout kind="info">
+  Always preview your MDX before publishing to catch syntax errors like unescaped `{` or `}` characters.
+</Callout>
+
+## Importing External Content
+
+Import content from various sources to bootstrap your docs.
+
+<Tabs>
+  <Tab title="Markdown Files" icon="file-text">
+    Upload `.md` or `.mdx` files via the import panel.
+
+    <CodeGroup tabs="CLI,Web UI">
+    ````bash
+    # Use CLI to push local files
+    yz-docs import ./local-docs/*.mdx --space=your-space-id
+    ````
+
+    ````bash
+    # Drag-and-drop in web UI
+    # Select files from your project repo
+    ````
+    </CodeGroup>
+  </Tab>
+  <Tab title="GitHub Repo" icon="github">
+    Connect your GitHub repo. Sync branches to mirror content.
+
+    Enter repo URL: `https://github.com/user/your-project-docs`.
+
+    <Image
+      src="https://via.placeholder.com/800x400?text=GitHub+Import+Screen"
+      alt="GitHub repo import interface"
+      width="800"
+      height="400"
+    />
+  </Tab>
+  <Tab title="HTML/ZIP" icon="archive">
+    Upload ZIP archives or HTML pages. The importer converts to MDX automatically.
+  </Tab>
+</Tabs>
+
+## Tagging and Categorizing Projects
+
+Tags help you organize and search docs quickly.
+
+| Tag Type   | Purpose                          | Example Tags              |
+|------------|----------------------------------|---------------------------|
+| Feature   | Core functionalities             | `ui`, `api`, `auth`      |
+| Status    | Document lifecycle               | `draft`, `published`     |
+| Category  | Project areas                    | `guide`, `reference`     |
+
+<Expandable title="Advanced Tagging Rules" default-open="false">
+  Use up to 10 tags per doc. Prefix with `@` for global tags, like `@internal`.
+
+  ```yaml
+  tags:
+    - guide
+    - @team:docs
+    - version:1.0
+  ```
+</Expandable>
+
+## Exporting and Archiving Docs
+
+Export for backups or migration, or archive old versions.
+
+<Steps>
+  <Step title="Export to ZIP" icon="download">
+    Select docs, choose `Export > ZIP`. Includes all MDX and assets.
+  </Step>
+  <Step title="Archive Page" icon="archive">
+    Move outdated docs to an `Archive` folder. Set status to `archived`.
+  </Step>
+  <Step title="Version Control" icon="git-branch">
+    Enable Git sync for automatic versioning.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Regularly review tags and archive inactive docs to keep your space clean. Next, explore [quickstart](/quickstart) for setup.
+</Callout>
